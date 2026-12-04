@@ -1,0 +1,5 @@
+# robots.txt da MGSC. Buscadores e buscadores por IA podem ler todo o site público.
+User-agent: *
+Allow: /
+
+Sitemap: https://mgsconstrucoes.com.br/sitemap.xml
